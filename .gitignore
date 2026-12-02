@@ -1,0 +1,5 @@
+.juako/
+__pycache__/
+*.sqlite*
+.env
+*.db
